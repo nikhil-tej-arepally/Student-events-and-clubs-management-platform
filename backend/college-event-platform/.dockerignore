@@ -1,0 +1,32 @@
+# Secrets
+.env
+.env.*
+
+# Maven build output
+target/
+
+# Git
+.git/
+.gitignore
+
+# Eclipse
+.project
+.classpath
+.settings/
+.factorypath
+
+# IDE files
+.idea/
+.vscode/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db

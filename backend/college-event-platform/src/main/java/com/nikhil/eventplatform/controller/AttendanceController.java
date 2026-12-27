@@ -23,7 +23,7 @@ public class AttendanceController {
     }
 
     @PreAuthorize(
-    	    "hasAnyRole('ADMIN','CLUB_COORDINATOR')"
+    	    "hasAnyRole('ADMIN','COORDINATOR')"
     	)
     @PostMapping(
             "/user/{userId}/event/{eventId}")

@@ -1,41 +1,37 @@
+
 import api from "../api/axiosConfig";
 
 const attendanceService = {
 
-  markAttendance: async (
-    userId,
-    eventId
-  ) => {
+  markAttendance: async (userId, eventId) => {
+    try {
+      const response = await api.post(
+        `/attendance/user/${userId}/event/${eventId}`
+      );
 
-    const response = await api.post(
+      return response.data;
 
-      `/attendance/user/${userId}/event/${eventId}`
+    } catch (error) {
+      console.error(
+        "Attendance Error:",
+        error.response?.status,
+        error.response?.data
+      );
 
-    );
-
-    return response.data;
+      throw error;
+    }
   },
 
-  getAttendanceForEvent: async (
-    eventId
-  ) => {
-
+  getAttendanceForEvent: async (eventId) => {
     const response = await api.get(
-
       `/attendance/event/${eventId}`
-
     );
 
     return response.data;
   },
 
   getMyAttendance: async () => {
-
-    const response = await api.get(
-
-      "/attendance/my"
-
-    );
+    const response = await api.get("/attendance/my");
 
     return response.data;
   }

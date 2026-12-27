@@ -50,14 +50,14 @@ function Navbar() {
 
           </Link>
 
-          <Link
-            className="btn btn-outline-light me-2"
-            to="/certificates"
-          >
-
-            Certificates
-
-          </Link>
+          {role === "STUDENT" && (
+  <Link
+    className="btn btn-outline-light me-2"
+    to="/certificates"
+  >
+    Certificates
+  </Link>
+)}
 
           {
 
