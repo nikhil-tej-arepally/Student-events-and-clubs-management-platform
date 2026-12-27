@@ -1,0 +1,26 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies
+**/node_modules/
+
+# Build outputs
+**/target/
+**/dist/
+**/build/
+
+# IDE files
+**/.idea/
+**/.vscode/
+**/.settings/
+**/.classpath
+**/.project
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
